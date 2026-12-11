@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "verified_at_gmt0": "2026-11-20T06:43:30Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_unified_silla_and_goryeo_korea_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Albers Equal-Area vector map of 8 Unified Silla and Goryeo provinces (including Tamna/Jeju): 424 settlements cleanly plotted with 8 non-overlapping white-boxed callouts (Gyeongju 350k, Kaesong 260k, Pyongyang 150k, Seoul 99,5k, Buyeo 69,9k, Jeonju 30,3k, Gimhae 28,3k, Daegu 20,1k)."
+    },
+    {
+      "file": "fig2_unified_silla_and_goryeo_korea_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panels A and B (668AD to 1392AD): Gyeongsang leads up to 1,33M ahead of Jeolla-Tamna (1,01M) and Gyeonggi-Gaegyeong (888,3k); Panel B captures the 750AD Silla peak (4,2M), 1200AD Goryeo peak (5,8M), sharp 1260AD Mongol invasion trough (4,3M), and 1392AD recovery (5,55M)."
+    },
+    {
+      "file": "fig3_unified_silla_and_goryeo_korea_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A stackplot showing Goryeo capital-sphere Gyeonggi-Gaegyeong expansion alongside Gyeongsang and Jeolla stability, and Panel B paired Peak vs Terminal bars (Gyeongsang 1,33M, Jeolla-Tamna 1,01M, Gyeonggi 888,3k, Yanggwang 754k, Bukgye 676,1k, Seohae 522k, Donggye 348k, Gyoju 290k)."
+    },
+    {
+      "file": "fig4_unified_silla_and_goryeo_korea_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A log-log rank-size scatter (n=424, plain ticks 1k-100k) and Panel B Leading 15 Settlements (Gyeongju 350k, Kaesong 260k, Pyongyang 150k, Seoul 99,5k, Buyeo 69,9k, Jeonju 30,3k, Gimhae 28,3k, Gongju 25k, Changwon 21,2k, Daegu 20,1k, Gwangju 18,4k, Haeju 18,4k, Ulsan 18,1k, Hamhung 18k, Uiju 15,8k)."
+    }
+  ],
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

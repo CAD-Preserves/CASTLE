@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "verified_at_gmt0": "2026-11-20T06:43:00Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_gojoseon_commanderies_and_three_kingdoms_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Albers Equal-Area vector map of 8 ancient Korean zones (including Tamna/Jeju): 209 settlements plotted cleanly with 8 non-overlapping boxed callouts (Pyongyang 180k, Gyeongju 180k, Buyeo 85k, Seoul 75k, Gimhae 35k, Daifang 28k, Goryeong 26k, Chungju 24k) and clean 3-column bottom legend."
+    },
+    {
+      "file": "fig2_gojoseon_commanderies_and_three_kingdoms_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panels A and B (250BC to 668AD): Pyongan-Taedong leads during Lelang/Gojoseon before Han-Geum Basin overtakes at 400AD to reach 756k and Gyeongbuk-Gyeongju surges to 576k; Panel B aggregate climbs smoothly from 700k to 3,6M inside +/-8% band with zero legend overlap."
+    },
+    {
+      "file": "fig3_gojoseon_commanderies_and_three_kingdoms_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A stackplot (0-100% evolution showing Silla/Gyeongbuk share growth and Pyongan-Taedong moderation after 0AD) and Panel B paired Peak vs Terminal bars (Han-Geum 756k, Pyongan-Taedong 648k, Gyeongbuk-Gyeongju 576k, Yeongsan-Honam 504k, Lower Nakdong 396k, Hwanghae-Imjin 324k, Hamgyong-Tumen 216k, Gangwon-Dongye 180k)."
+    },
+    {
+      "file": "fig4_gojoseon_commanderies_and_three_kingdoms_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A log-log rank-size scatter (n=209, clean human log ticks 5k-200k) and Panel B Leading 15 Settlements (Gyeongju 180k, Pyongyang 180k, Buyeo 85k, Seoul 75k, Anhak Palace 55k, Gongju 55k, Iksan 38k, Gimhae 35k, Daifang 28k, Goryeong 26k, Chungju 24k, Sangju 24k, Naju 22k, Andong 20k, Anju 20k)."
+    }
+  ],
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

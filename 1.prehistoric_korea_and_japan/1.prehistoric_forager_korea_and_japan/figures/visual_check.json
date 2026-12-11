@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "verified_at_gmt0": "2026-11-20T06:42:00Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_prehistoric_and_food_gathering_korea_and_japan_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected full Albers Equal-Area vector map of 14 prehistoric Korea-Japan biophysical regions: 821 sites rendered cleanly with 8 non-overlapping callouts (Sannai-Maruyama 650, Odong 520, Namgyong 550, Ganghwa 520, Gochang 650, Songguk-ri 1,2k, Geomdan-ri 780, Daepyeong-ri 1,4k) and 4-column legend cleanly placed beneath the frame."
+    },
+    {
+      "file": "fig2_prehistoric_and_food_gathering_korea_and_japan_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panels A and B (10000BC to 250BC): Kanto-Shinano Middle Jomon peak at 3000BC (125k) and subsequent Mumun Korean surge (Han-Geum, Amnok-Taedong, Nakdong) render cleanly; Panel B aggregate hits 371k at 3000BC, dips to 310k at 2000BC, and climbs to 820k at 250BC inside +/-8% band with zero overlap."
+    },
+    {
+      "file": "fig3_prehistoric_and_food_gathering_korea_and_japan_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A stackplot (0-100% sub-regional share transition from Middle Jomon Kanto bulge to Late Mumun Korean basins) and Panel B paired Peak vs Terminal horizontal bars (Han-Geum 196k, Amnok-Taedong 175k, Nakdong 161k, Kanto 125,3k peak vs low terminal). All labels stay inside bounds."
+    },
+    {
+      "file": "fig4_prehistoric_and_food_gathering_korea_and_japan_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A log-log rank-size scatter (n=821, plain European log ticks 100-1k) and Panel B Leading 15 Prehistoric Settlements (Daepyeong-ri 1,4k, Songguk-ri 1,2k, Geomdan-ri 780, Gochang 650, Sannai-Maruyama 650, Hwasun 580, Namgyong 550, Ganghwa 520, Odong 520, Hunam-ri 450, Kasori 420) with crisp headroom."
+    }
+  ],
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

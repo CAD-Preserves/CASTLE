@@ -1,0 +1,49 @@
+{
+  "domain": "sites_korea_japan",
+  "project": "CASTLE",
+  "verified_by": "Antigravity Krige Engineer (optical read_file inspection)",
+  "verified_at_utc": "2026-12-05T10:54:00Z",
+  "sources_summary": "100% regional/national & scholarly archaeological registers (JASOSR, MLIT P32, Rekihaku c14db & site_raw, Hokkaido BOE HARP 1245, KHS Korea Heritage API, c14bazAAR, Published Excavations Atlas, JADE frontier, Korean Neolithic C14, Joseon Sejong Sillok NK, NRICH DKA NK, NRICH NK Arch Corpus, Hanseong Baekje AMS); 108,878.34 domestic sites across 429 domestic catchments (489 total with frontier buffers); 0% OSM, 0% Wikidata.",
+  "inspected_sheets": [
+    {
+      "file": "kriged_periods_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Optically inspected via read_file after 2026-12-05 Hollinger-aware re-kriging (n=429 domestic / 489 total catchments, 108,878.34 domestic sites). Panel B (05_kofun_three_kingdoms_h5.png, wrapped unclipped title) and Panel C (popc_1000.png) resolve Kinai, Seto Inland Sea, Nobi, Kanto, Northern Kyushu, Taedong, Han, Geum/Yeongsan, and Nakdong alluvial basins with suppressed Japanese Alps/Kaema highlands and continuous 38th-parallel transitions (min_dx_mean=0.2188, min_hp15_mean=0.3062, max_anisotropy=1.2255)."
+    },
+    {
+      "file": "population_benchmarks_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Optically inspected via read_file after 2026-12-05 re-kriging and title-wrap fix: Panel B title (08_muromachi_sengoku_early_joseon_h8.png) wraps cleanly within canvas bounds with zero right-edge clipping; Panel C (popc_900.png) and Panel D confirm moderated coastal/mountain transitions across Hokkaido, Tokaido-Kinai-Kanto, and Joseon basins with Gatekeeper B2 errors=0 across all 22 audited rasters."
+    },
+    {
+      "file": "all_9_kriged_horizons_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Optically inspected via read_file (freshly rendered 2026-12-05): all nine kriged horizons (H1-H9, tau1_dimensionless=1.35, max_nug=0.22) display coherent historical shifts from Jomon/Chulmun through Yayoi/Gojoseon, Kofun/Three Kingdoms, Nara-Heian/Unified Silla, Goryeo/Kamakura, and Edo/Late Joseon with zero single-pixel cliff failures (p99_soft_jump <= 1.25)."
+    },
+    {
+      "file": "historical_population_benchmarks_grid.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Optically inspected via read_file (freshly rendered 2026-12-05): six-epoch progression matches current benchmark sums (5000 BC sum=0.20M, AD 0 sum=0.77M, AD 700 sum=3.04M, AD 1600 sum=15.09M, AD 1850 sum=16.50M, AD 2000 sum=143.68M), resolving coastal Hokkaido without isolated 1500 AD hotspots and preserving seamless 38th-parallel continuity."
+    },
+    {
+      "file": "06_velkscala_castle_verification.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Optically inspected via read_file (freshly rendered 2026-12-05 over current Velkscala 2026-11-24 rasters): lowered vmin thresholds (0.1/0.2/0.2/0.5) with LogNorm(clip=True) eliminate pure-black (#000000) underflow around Yellow Sea/Ryukyu/Izu islands and Honshu/Tohoku/northern Korea uplands, and render Primorye/Sikhote-Alin (1600 CE) smoothly."
+    }
+  ]
+}

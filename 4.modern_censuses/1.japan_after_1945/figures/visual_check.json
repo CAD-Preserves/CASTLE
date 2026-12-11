@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "verified_at_gmt0": "2026-11-20T06:44:30Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_japan_after_1945_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Albers Equal-Area vector map of 47 contemporary Japanese prefectures grouped into 8 macro-region legend entries plus framed Ryukyu/Okinawa inset: 1.683 municipal centres cleanly plotted with 8 clear boxed callouts (Tokyo 9,88M, Osaka 3,01M, Nagoya 2,35M, Sapporo 1,97M, Fukuoka 1,66M, Hiroshima 1,2M, Sendai 1,1M, Niigata 813,8k)."
+    },
+    {
+      "file": "fig2_japan_after_1945_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panels A and B (1945AD to 2026AD): Tokyo climbs steadily to 14,29M and Kanagawa overtakes Osaka around 2005AD to reach 9,24M while Hokkaido peaks at 5,69M and contracts; Panel B shows national expansion from 72,53M to the 128,06M 2010AD peak and post-2010 ageing decline to 122,45M."
+    },
+    {
+      "file": "fig3_japan_after_1945_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A stacked share evolution highlighting Tokaido Pacific Belt concentration (Tokyo, Kanagawa, Saitama, Chiba, Osaka, Aichi) and Panel B paired Peak vs Terminal bars (Tokyo 14,29M, Kanagawa 9,24M, Osaka 8,87M, Aichi 7,54M, Saitama 7,34M, Chiba 6,28M, Hokkaido 5,69M, Hyogo 5,59M, Fukuoka 5,14M, Shizuoka 3,82M)."
+    },
+    {
+      "file": "fig4_japan_after_1945_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A log-log rank-size curve (n=1.683, clean human log ticks 1k-10M) and Panel B Leading 15 Municipalities (Tokyo 9,88M, Yokohama 3,78M, Osaka 3,01M, Nagoya 2,35M, Sapporo 1,97M, Fukuoka 1,66M, Kawasaki 1,56M, Kobe 1,54M, Kyoto 1,48M, Saitama 1,35M, Hiroshima 1,2M, Sendai 1,1M, Kitakyushu 1,07M, Chiba 995k, Sakai 842k)."
+    }
+  ],
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

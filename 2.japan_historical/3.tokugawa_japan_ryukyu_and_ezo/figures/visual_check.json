@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "verified_at_gmt0": "2026-11-20T06:42:30Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_tokugawa_japan_ryukyu_and_ezo_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Albers Equal-Area vector map of 11 Tokugawa circuits, Ryukyu Kingdom (with Pacific inset) and Ezo: 1.078 castle/post-town points plotted with 8 clear non-overlapping callouts (Tokyo 1,1M, Osaka 410k, Utsunomiya 202,7k, Takasaki 185,9k, Oita 154k, Miyazaki 148,9k, Fukuyama 139,1k, Nagoya 123,3k) and clean legend."
+    },
+    {
+      "file": "fig2_tokugawa_japan_ryukyu_and_ezo_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panels A and B (1603AD to 1868AD): Kanto Eight Provinces peaks at 5,63M ahead of Kinai (4,63M) and Kyushu (4,28M), clearly showing the Tenmei (1780s-1792AD) and Tenpo (1830s) famine troughs; Panel B rises from 12,27M to the 31,28M 1721AD plateau and 33,3M in 1868AD."
+    },
+    {
+      "file": "fig3_tokugawa_japan_ryukyu_and_ezo_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A stackplot (0-100% regional balance across Tokugawa era) and Panel B paired Peak vs Terminal bars (Kanto 5,63M, Kinai 4,63M, Kyushu 4,28M, Chugoku 3,86M, Tohoku 3,44M, Tokai 3,4M, Hokuriku 3,33M, Shikoku 2,43M, Tosan 2,36M, Ryukyu 164,3k) with zero overlap."
+    },
+    {
+      "file": "fig4_tokugawa_japan_ryukyu_and_ezo_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A log-log rank-size scatter (n=1.078, plain ticks 1k-1M) and Panel B Leading 15 Settlements dominated by the three great metropolises Tokyo/Edo (1,1M), Osaka (410k) and Kyoto (390k) followed by regional castle towns (202,7k-185,9k), with ample right-hand bar headroom."
+    }
+  ],
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

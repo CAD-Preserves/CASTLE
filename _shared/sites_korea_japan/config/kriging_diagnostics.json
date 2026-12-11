@@ -1,0 +1,553 @@
+{
+  "active_domestic_catchments": 429,
+  "adm2_coverage_ratio": 1,
+  "domestic_catchments": 429,
+  "domestic_site_count_unique_sum": 108878.33999999995,
+  "generated_at_gmt0": "2026-12-07T23:28:00.583Z",
+  "kriged_raster_stats": {
+    "palaeolithic_early_jomon_chulmun": {
+      "active_cells": 9264,
+      "filename": "01_palaeolithic_early_jomon_chulmun_h1.png",
+      "max_value": 10.365431,
+      "mean_value": 4.545394,
+      "p50_value": 4.588267,
+      "p90_value": 6.66342,
+      "p99_value": 8.453831,
+      "valid_mask_cells": 13644
+    },
+    "middle_jomon_chulmun": {
+      "active_cells": 9338,
+      "filename": "02_middle_jomon_chulmun_h2.png",
+      "max_value": 12.950886,
+      "mean_value": 3.942533,
+      "p50_value": 3.892655,
+      "p90_value": 6.178828,
+      "p99_value": 8.02239,
+      "valid_mask_cells": 13644
+    },
+    "late_jomon_mumun_bronze": {
+      "active_cells": 9557,
+      "filename": "03_late_jomon_mumun_bronze_h3.png",
+      "max_value": 201.88884,
+      "mean_value": 3.274777,
+      "p50_value": 2.159041,
+      "p90_value": 6.022851,
+      "p99_value": 22.269676,
+      "valid_mask_cells": 13644
+    },
+    "yayoi_gojoseon_commanderies": {
+      "active_cells": 9686,
+      "filename": "04_yayoi_gojoseon_commanderies_h4.png",
+      "max_value": 328.823242,
+      "mean_value": 3.754938,
+      "p50_value": 2.286231,
+      "p90_value": 7.543648,
+      "p99_value": 24.433922,
+      "valid_mask_cells": 13644
+    },
+    "kofun_three_kingdoms": {
+      "active_cells": 9933,
+      "filename": "05_kofun_three_kingdoms_h5.png",
+      "max_value": 446.553986,
+      "mean_value": 2.945042,
+      "p50_value": 1.325693,
+      "p90_value": 6.233151,
+      "p99_value": 25.255772,
+      "valid_mask_cells": 13644
+    },
+    "nara_heian_unified_silla": {
+      "active_cells": 9989,
+      "filename": "06_nara_heian_unified_silla_h6.png",
+      "max_value": 385.496368,
+      "mean_value": 2.893445,
+      "p50_value": 1.108198,
+      "p90_value": 6.717694,
+      "p99_value": 28.774784,
+      "valid_mask_cells": 13644
+    },
+    "late_heian_kamakura_goryeo": {
+      "active_cells": 9994,
+      "filename": "07_late_heian_kamakura_goryeo_h7.png",
+      "max_value": 391.519012,
+      "mean_value": 2.295188,
+      "p50_value": 0.909565,
+      "p90_value": 5.311296,
+      "p99_value": 22.474154,
+      "valid_mask_cells": 13644
+    },
+    "muromachi_sengoku_early_joseon": {
+      "active_cells": 10060,
+      "filename": "08_muromachi_sengoku_early_joseon_h8.png",
+      "max_value": 302.366577,
+      "mean_value": 2.188887,
+      "p50_value": 0.839494,
+      "p90_value": 5.036322,
+      "p99_value": 19.324598,
+      "valid_mask_cells": 13644
+    },
+    "edo_late_joseon_imperial": {
+      "active_cells": 10253,
+      "filename": "09_edo_late_joseon_imperial_h9.png",
+      "max_value": 134.926193,
+      "mean_value": 2.20511,
+      "p50_value": 0.854219,
+      "p90_value": 5.389686,
+      "p99_value": 18.623993,
+      "valid_mask_cells": 13644
+    }
+  },
+  "median_voronoi_radius_km": 21.05,
+  "p90_voronoi_radius_km": 26.7,
+  "raw_tau1_dimensionless": 3.0805,
+  "residual_kriging_wls_betas": {
+    "palaeolithic_early_jomon_chulmun": {
+      "beta_0_hab": 0.4246,
+      "beta_1_nat": 0.1712,
+      "beta_2_eco": 0.1231,
+      "beta_3_fluvial": 0.1337,
+      "beta_4_coastal": 0.1342
+    },
+    "middle_jomon_chulmun": {
+      "beta_0_hab": 0.3556,
+      "beta_1_nat": 0.057,
+      "beta_2_eco": 0.0812,
+      "beta_3_fluvial": 0.1234,
+      "beta_4_coastal": 0.1242
+    },
+    "late_jomon_mumun_bronze": {
+      "beta_0_hab": 0.2818,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.034,
+      "beta_3_fluvial": 0.1035,
+      "beta_4_coastal": 0.1043
+    },
+    "yayoi_gojoseon_commanderies": {
+      "beta_0_hab": 0.2377,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.0123,
+      "beta_3_fluvial": 0.0879,
+      "beta_4_coastal": 0.095
+    },
+    "kofun_three_kingdoms": {
+      "beta_0_hab": 0.0995,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0723,
+      "beta_4_coastal": 0.0362
+    },
+    "nara_heian_unified_silla": {
+      "beta_0_hab": 0.0518,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0471,
+      "beta_4_coastal": 0.0425
+    },
+    "late_heian_kamakura_goryeo": {
+      "beta_0_hab": 0.0477,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0545,
+      "beta_4_coastal": 0.0366
+    },
+    "muromachi_sengoku_early_joseon": {
+      "beta_0_hab": 0.0413,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0592,
+      "beta_4_coastal": 0.0324
+    },
+    "edo_late_joseon_imperial": {
+      "beta_0_hab": 0.0355,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0532,
+      "beta_4_coastal": 0.038
+    }
+  },
+  "tau1_dimensionless": 1.35,
+  "tau2_dimensionless": 2.9025,
+  "urban_mask_applied": true,
+  "urban_mask_buffer_radius": 1,
+  "valid_cells": 13644,
+  "variogram_models": {
+    "palaeolithic_early_jomon_chulmun": {
+      "c0_nugget": 0.004036,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 45.28,
+      "empirical_gammas": [
+        0.006477,
+        0.006477,
+        0.006708,
+        0.008226,
+        0.010536,
+        0.011278,
+        0.012801,
+        0.015212,
+        0.017327
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.3484,
+        1.8079,
+        2.5135,
+        3.565,
+        4.8648,
+        6.7156,
+        9.2828,
+        12.6388
+      ],
+      "eta_nugget_ratio": 0.2821,
+      "nugget_to_sill_ratio": 0.22,
+      "raw_nugget_to_sill_ratio": 0.2663,
+      "raw_tau1_dimensionless": 2.1511,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.4246,
+        "beta_1_nat": 0.1712,
+        "beta_2_eco": 0.1231,
+        "beta_3_fluvial": 0.1337,
+        "beta_4_coastal": 0.1342
+      },
+      "residual_r2": 0.9444,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "middle_jomon_chulmun": {
+      "c0_nugget": 0.002926,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 54.61,
+      "empirical_gammas": [
+        0.00451,
+        0.00451,
+        0.005233,
+        0.005748,
+        0.00814,
+        0.009235,
+        0.011167,
+        0.012201,
+        0.012441
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.3484,
+        1.8079,
+        2.5135,
+        3.565,
+        4.8648,
+        6.7156,
+        9.2828,
+        12.6388
+      ],
+      "eta_nugget_ratio": 0.2821,
+      "nugget_to_sill_ratio": 0.22,
+      "raw_nugget_to_sill_ratio": 0.2211,
+      "raw_tau1_dimensionless": 2.5944,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.3556,
+        "beta_1_nat": 0.057,
+        "beta_2_eco": 0.0812,
+        "beta_3_fluvial": 0.1234,
+        "beta_4_coastal": 0.1242
+      },
+      "residual_r2": 0.9425,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "late_jomon_mumun_bronze": {
+      "c0_nugget": 0.001775,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 78.19,
+      "empirical_gammas": [
+        0.00511,
+        0.00511,
+        0.003498,
+        0.004973,
+        0.005846,
+        0.006565,
+        0.007672,
+        0.008013,
+        0.00857
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.3484,
+        1.8079,
+        2.5135,
+        3.565,
+        4.8648,
+        6.7156,
+        9.2828,
+        12.6388
+      ],
+      "eta_nugget_ratio": 0.2821,
+      "nugget_to_sill_ratio": 0.22,
+      "raw_nugget_to_sill_ratio": 0.7633,
+      "raw_tau1_dimensionless": 3.7144,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.2818,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.034,
+        "beta_3_fluvial": 0.1035,
+        "beta_4_coastal": 0.1043
+      },
+      "residual_r2": 0.9298,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "yayoi_gojoseon_commanderies": {
+      "c0_nugget": 0.003112,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 72.01,
+      "empirical_gammas": [
+        0.008579,
+        0.008579,
+        0.006495,
+        0.008398,
+        0.010678,
+        0.011777,
+        0.013659,
+        0.013634,
+        0.014106
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.3484,
+        1.8079,
+        2.5135,
+        3.565,
+        4.8648,
+        6.7156,
+        9.2828,
+        12.6388
+      ],
+      "eta_nugget_ratio": 0.2821,
+      "nugget_to_sill_ratio": 0.22,
+      "raw_nugget_to_sill_ratio": 0.7126,
+      "raw_tau1_dimensionless": 3.421,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.2377,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.0123,
+        "beta_3_fluvial": 0.0879,
+        "beta_4_coastal": 0.095
+      },
+      "residual_r2": 0.9312,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "kofun_three_kingdoms": {
+      "c0_nugget": 0.002391,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 69,
+      "empirical_gammas": [
+        0.006732,
+        0.006732,
+        0.005354,
+        0.006923,
+        0.008598,
+        0.010037,
+        0.010784,
+        0.010494,
+        0.010482
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.3484,
+        1.8079,
+        2.5135,
+        3.565,
+        4.8648,
+        6.7156,
+        9.2828,
+        12.6388
+      ],
+      "eta_nugget_ratio": 0.2821,
+      "nugget_to_sill_ratio": 0.22,
+      "raw_nugget_to_sill_ratio": 0.6487,
+      "raw_tau1_dimensionless": 3.2781,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.0995,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0723,
+        "beta_4_coastal": 0.0362
+      },
+      "residual_r2": 0.9332,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "nara_heian_unified_silla": {
+      "c0_nugget": 0.002293,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 74.09,
+      "empirical_gammas": [
+        0.005148,
+        0.005148,
+        0.004103,
+        0.005142,
+        0.006253,
+        0.007386,
+        0.007945,
+        0.007645,
+        0.009017
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.3484,
+        1.8079,
+        2.5135,
+        3.565,
+        4.8648,
+        6.7156,
+        9.2828,
+        12.6388
+      ],
+      "eta_nugget_ratio": 0.2821,
+      "nugget_to_sill_ratio": 0.22,
+      "raw_nugget_to_sill_ratio": 0.7155,
+      "raw_tau1_dimensionless": 3.5196,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.0518,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0471,
+        "beta_4_coastal": 0.0425
+      },
+      "residual_r2": 0.9357,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "late_heian_kamakura_goryeo": {
+      "c0_nugget": 0.001031,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 68.9,
+      "empirical_gammas": [
+        0.002496,
+        0.002496,
+        0.002059,
+        0.002501,
+        0.003194,
+        0.00346,
+        0.003798,
+        0.003921,
+        0.00408
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.3484,
+        1.8079,
+        2.5135,
+        3.565,
+        4.8648,
+        6.7156,
+        9.2828,
+        12.6388
+      ],
+      "eta_nugget_ratio": 0.2821,
+      "nugget_to_sill_ratio": 0.22,
+      "raw_nugget_to_sill_ratio": 0.7137,
+      "raw_tau1_dimensionless": 3.2732,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.0477,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0545,
+        "beta_4_coastal": 0.0366
+      },
+      "residual_r2": 0.9021,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "muromachi_sengoku_early_joseon": {
+      "c0_nugget": 0.001029,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 60.64,
+      "empirical_gammas": [
+        0.002255,
+        0.002255,
+        0.002095,
+        0.002419,
+        0.003067,
+        0.003278,
+        0.003581,
+        0.003826,
+        0.003971
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.3484,
+        1.8079,
+        2.5135,
+        3.565,
+        4.8648,
+        6.7156,
+        9.2828,
+        12.6388
+      ],
+      "eta_nugget_ratio": 0.2821,
+      "nugget_to_sill_ratio": 0.22,
+      "raw_nugget_to_sill_ratio": 0.5853,
+      "raw_tau1_dimensionless": 2.881,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.0413,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0592,
+        "beta_4_coastal": 0.0324
+      },
+      "residual_r2": 0.9094,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "edo_late_joseon_imperial": {
+      "c0_nugget": 0.00102,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 61.18,
+      "empirical_gammas": [
+        0.002261,
+        0.002261,
+        0.002105,
+        0.002401,
+        0.003008,
+        0.003195,
+        0.003478,
+        0.003691,
+        0.003867
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.3484,
+        1.8079,
+        2.5135,
+        3.565,
+        4.8648,
+        6.7156,
+        9.2828,
+        12.6388
+      ],
+      "eta_nugget_ratio": 0.2821,
+      "nugget_to_sill_ratio": 0.22,
+      "raw_nugget_to_sill_ratio": 0.616,
+      "raw_tau1_dimensionless": 2.9067,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.0355,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0532,
+        "beta_4_coastal": 0.038
+      },
+      "residual_r2": 0.9083,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    }
+  },
+  "wls_covariates_active": true
+}

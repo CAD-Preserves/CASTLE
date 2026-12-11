@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "verified_at_gmt0": "2026-11-20T06:43:00Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_meiji_and_imperial_japan_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Albers Equal-Area vector map of 47 Meiji-Imperial prefectures grouped cleanly into 8 macro-region legend blocks plus Ryukyu/Okinawa inset: 1.683 settlements rendered cleanly with 8 non-overlapping boxed callouts (Tokyo 6,78M, Osaka 3,25M, Nagoya 1,33M, Kitakyushu 750k, Hamamatsu 606,7k, Utsunomiya 377,5k, Fukuyama 359k, Oita 353,3k)."
+    },
+    {
+      "file": "fig2_meiji_and_imperial_japan_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panels A and B (1868AD to 1945AD): Panel A captures Tokyo (6,92M) and Osaka (4,55M) peaking in 1940AD before steep 1945AD wartime evacuation drops while Hokkaido climbs steadily to 3,52M; Panel B aggregate expands from 33,27M to 73,36M (1940AD) and 72,53M (1945AD) inside +/-8% bounds."
+    },
+    {
+      "file": "fig3_meiji_and_imperial_japan_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A stacked share plot (Tokyo/Osaka share expansion until 1940AD followed by 1945AD evacuation trough) and Panel B paired Peak vs Terminal bars (Tokyo 6,92M, Osaka 4,55M, Hokkaido 3,52M, Hyogo 3M, Aichi 2,99M, Shizuoka 2,96M, Fukuoka 2,93M, Ibaraki 2,34M, Hiroshima 2,28M, Saitama 2,1M)."
+    },
+    {
+      "file": "fig4_meiji_and_imperial_japan_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A log-log rank-size curve (n=1.683, clean human log ticks 1k-10M) and Panel B Leading 15 Settlements (Tokyo 6,78M, Osaka 3,25M, Nagoya 1,33M, Kyoto 1,09M, Yokohama 968,1k, Kobe 967,2k, Kitakyushu 750k, Hamamatsu 606,7k, Hiroshima 344k, Gifu 331,1k) with zero text overlaps."
+    }
+  ],
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0_adm123_attestation",
+  "region": "CASTLE",
+  "updated_at_utc": "2026-12-07T03:57:33Z",
+  "entries": [
+    {
+      "year_start": -3000,
+      "year_end": -108,
+      "adm1": "unattested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "Pre-literate Yayoi/Gojoseon era; no state-wide cadastral or sub-administrative boundaries survive."
+    },
+    {
+      "year_start": -107,
+      "year_end": 667,
+      "adm1": "partially_attested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "Han commanderies, Samhan confederacies, and Yamato/Silla/Gaya attested at ADM1; Hokkaido/Ezo & lower tiers unattested."
+    },
+    {
+      "year_start": 668,
+      "year_end": 793,
+      "adm1": "partially_attested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "Ritsuryo 68 Kuni & Unified Silla 9-ju attested at ADM1; lower tiers & Ezo Ainu unattested."
+    },
+    {
+      "year_start": 794,
+      "year_end": 1192,
+      "adm1": "partially_attested",
+      "adm2": "partially_attested",
+      "adm3": "partially_attested",
+      "reason": "Ritsuryo 68 Kuni, Unified Silla 9-ju, and Goryeo 5-do 2-gye attested at ADM1; OHM Jeju/Yeonghae at ADM2 (from 1018/1105) and Heian-kyo imperial capital at ADM3; Ezo unadministered."
+    },
+    {
+      "year_start": 1193,
+      "year_end": 1663,
+      "adm1": "partially_attested",
+      "adm2": "partially_attested",
+      "adm3": "unattested",
+      "reason": "Ritsuryo 68 Kuni, Goryeo 5-do 2-gye, Joseon Paldo attested at ADM1; isolated OHM Korean Bu/Mok/Hyeon (Jejumok, Yeonghae) at ADM2; Ezo Ainu unadministered."
+    },
+    {
+      "year_start": 1664,
+      "year_end": 1706,
+      "adm1": "partially_attested",
+      "adm2": "partially_attested",
+      "adm3": "unattested",
+      "reason": "Japan 68 Kuni, Matsumae Oshima Wajinchi, Ryukyu Kingdom, and 204 Tokugawa Daimyo Domains (CHGIS 1664) attested; Joseon Paldo ADM1 attested; northern/eastern Ainu Ezochi unadministered."
+    },
+    {
+      "year_start": 1707,
+      "year_end": 1798,
+      "adm1": "partially_attested",
+      "adm2": "partially_attested",
+      "adm3": "partially_attested",
+      "reason": "Japan 68 Kuni, Matsumae Oshima Wajinchi, Ryukyu Kingdom, and 204 Tokugawa Daimyo Domains (CHGIS 1664) attested; isolated OHM Okishinden reclaimed mura attested at ADM3; Joseon Paldo ADM1 attested; Ainu Ezochi unadministered."
+    },
+    {
+      "year_start": 1799,
+      "year_end": 1871,
+      "adm1": "partially_attested",
+      "adm2": "partially_attested",
+      "adm3": "partially_attested",
+      "reason": "Japan 68 Kuni, Ezo Magistracy (Hokkaido from 1799, S. Kurils from 1855), Ryukyu Kingdom, and Tokugawa Domains attested; isolated OHM Okishinden reclaimed mura attested at ADM3; Joseon Paldo ADM1 attested."
+    },
+    {
+      "year_start": 1872,
+      "year_end": 1944,
+      "adm1": "attested",
+      "adm2": "partially_attested",
+      "adm3": "partially_attested",
+      "reason": "Meiji Prefectures & 13-do Chosen ADM1 fully attested; pre-1945 Tier-1 OHM Gun/Bu & Keijo 8 Gu/Meiji Mura partially attested at ADM2/ADM3 without modern border retrofitting."
+    },
+    {
+      "year_start": 1945,
+      "year_end": 2026,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "partially_attested",
+      "reason": "Post-1945 Japan (47 Todofuken -> 1,118 Gun/Subprefectures/Cities -> 1,741 Shichoson) & South Korea (17 Provinces/Cities -> 228 Sigungu -> 3,503 Eup/Myeon/Dong) fully attested; North Korea ADM2 attested (179 counties) while DPRK ADM3 remains honestly unattested."
+    }
+  ]
+}

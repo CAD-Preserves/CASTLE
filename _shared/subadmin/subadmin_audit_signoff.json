@@ -1,0 +1,931 @@
+{
+  "aligned_plates": [
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9261,
+      "land_water_iou": 0.9421,
+      "max_jacobian_anisotropy": 0.9905,
+      "overlay_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/calib_jp_yamato_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "jp_yamato_svg",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/report_jp_yamato_svg.json",
+      "rms_px": 0.503,
+      "verified_at": "2026-12-02T22:33:29.073Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\report_jp_yamato_svg.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.9259
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9929,
+      "land_water_iou": 0.9406,
+      "max_jacobian_anisotropy": 2.3369,
+      "overlay_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/calib_jp_provinces_svg.png",
+      "partition_count": 3,
+      "partition_mode": "continuous",
+      "plate_id": "jp_provinces_svg",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/report_jp_provinces_svg.json",
+      "rms_px": 0.384,
+      "verified_at": "2026-12-02T22:33:29.477Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\report_jp_provinces_svg.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.9008
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.8565,
+      "land_water_iou": 0.9443,
+      "max_jacobian_anisotropy": 1.0219,
+      "overlay_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/calib_kr_375_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "kr_375_svg",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/report_kr_375_svg.json",
+      "rms_px": 0.326,
+      "verified_at": "2026-12-02T22:33:29.844Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\report_kr_375_svg.json.water_params.json",
+      "worst_tile_median_px": 2,
+      "worst_tile_recall_3px": 0.668
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.8388,
+      "land_water_iou": 0.9425,
+      "max_jacobian_anisotropy": 0.935,
+      "overlay_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/calib_kr_500_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "kr_500_svg",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/report_kr_500_svg.json",
+      "rms_px": 0.386,
+      "verified_at": "2026-12-02T22:33:30.220Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\report_kr_500_svg.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.6941
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.8652,
+      "land_water_iou": 0.9341,
+      "max_jacobian_anisotropy": 0.9736,
+      "overlay_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/calib_kr_576_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "kr_576_svg",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/report_kr_576_svg.json",
+      "rms_px": 0.372,
+      "verified_at": "2026-12-02T22:33:30.678Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\report_kr_576_svg.json.water_params.json",
+      "worst_tile_median_px": 2.236,
+      "worst_tile_recall_3px": 0.6746
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9108,
+      "land_water_iou": 0.9163,
+      "max_jacobian_anisotropy": 0.979,
+      "overlay_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/calib_kr_4cmd.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "kr_4cmd",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/report_kr_4cmd.json",
+      "rms_px": 0.1,
+      "verified_at": "2026-12-02T22:33:31.114Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\report_kr_4cmd.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.9818
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9743,
+      "land_water_iou": 0.9672,
+      "max_jacobian_anisotropy": 0.9902,
+      "overlay_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/calib_kr_001.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "kr_001",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/report_kr_001.json",
+      "rms_px": 1.905,
+      "verified_at": "2026-12-02T22:33:31.504Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\report_kr_001.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.9615
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9718,
+      "land_water_iou": 0.9671,
+      "max_jacobian_anisotropy": 0.9904,
+      "overlay_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/calib_kr_204.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "kr_204",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/report_kr_204.json",
+      "rms_px": 1.905,
+      "verified_at": "2026-12-02T22:33:31.825Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\report_kr_204.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.9615
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9741,
+      "land_water_iou": 0.9673,
+      "max_jacobian_anisotropy": 0.9902,
+      "overlay_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/calib_kr_300.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "kr_300",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/report_kr_300.json",
+      "rms_px": 1.905,
+      "verified_at": "2026-12-02T22:33:32.203Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\report_kr_300.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.9615
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.8653,
+      "land_water_iou": 0.853,
+      "max_jacobian_anisotropy": 1.018,
+      "overlay_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/calib_kr_9ju.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "kr_9ju",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/report_kr_9ju.json",
+      "rms_px": 0.581,
+      "verified_at": "2026-12-02T22:33:32.533Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\report_kr_9ju.json.water_params.json",
+      "worst_tile_median_px": 1.414,
+      "worst_tile_recall_3px": 0.7885
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.935,
+      "land_water_iou": 0.9446,
+      "max_jacobian_anisotropy": 1.1077,
+      "overlay_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/calib_kr_1020.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "kr_1020",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/report_kr_1020.json",
+      "rms_px": 1.517,
+      "verified_at": "2026-12-02T22:33:32.948Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\report_kr_1020.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.9412
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.94,
+      "land_water_iou": 0.9437,
+      "max_jacobian_anisotropy": 1.1151,
+      "overlay_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/calib_kr_1270.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "kr_1270",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/report_kr_1270.json",
+      "rms_px": 1.517,
+      "verified_at": "2026-12-02T22:33:33.271Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\report_kr_1270.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.9412
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.863,
+      "land_water_iou": 0.9285,
+      "max_jacobian_anisotropy": 1.0719,
+      "overlay_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/calib_jp_emishi_7c.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "jp_emishi_7c",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/report_jp_emishi_7c.json",
+      "rms_px": 0.82,
+      "verified_at": "2026-12-02T22:33:33.629Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\report_jp_emishi_7c.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.8011
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.8632,
+      "land_water_iou": 0.93,
+      "max_jacobian_anisotropy": 0.9985,
+      "overlay_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/calib_jp_emishi_8c.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "jp_emishi_8c",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/report_jp_emishi_8c.json",
+      "rms_px": 0.827,
+      "verified_at": "2026-12-02T22:33:33.954Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\report_jp_emishi_8c.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.7995
+    }
+  ],
+  "approved_at": "2026-12-02T22:34:52.865Z",
+  "auditor_conv_id": "4aade6f7-2760-423e-8ff4-54e27b4b2daa",
+  "auditor_role": "viscount_subadmin_auditor",
+  "inspected_blind_overlays": [
+    {
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/jp_yamato_svg_blind_blend.png",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/jp_yamato_svg_zoom_crops.png",
+      "notes": "Inspected jp_yamato_svg blind_blend and zoom_crops: Yamato Kingship polygon aligns crisply across Honshu, Seto Inland Sea, Shikoku, northern Kyushu, Sado, and Tsushima with clean Suwa-Emishi and Kumaso-Hayato boundaries.",
+      "plate_id": "jp_yamato_svg"
+    },
+    {
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/jp_provinces_svg_blind_blend.png",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/jp_provinces_svg_zoom_crops.png",
+      "notes": "Inspected jp_provinces_svg blind_blend and zoom_crops: all 67 provinces including Kozuke, Mimasaka, Chiba/Kazusa/Shimosa, Kaga/Noto/Echizen, and Mutsu/Dewa align cleanly with zero inland exclaves or holes.",
+      "plate_id": "jp_provinces_svg"
+    },
+    {
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_500_svg_blind_blend.png",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_500_svg_zoom_crops.png",
+      "notes": "Inspected kr_500_svg blind_blend and zoom_crops: Goguryeo, Baekje, Silla, Gaya, Tamna, and Usan align cleanly along Hangang/Geumgang/Nakdong borders with zero interior hillshade holes or exclaves.",
+      "plate_id": "kr_500_svg"
+    },
+    {
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_001_blind_blend.png",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_001_zoom_crops.png",
+      "notes": "Inspected kr_001 blind_blend and zoom_crops: Lelang, Dongokjeo, Bukokjeo, Gaema, Guda, Dongye, Baekje, Mahan, Jinhan, Silla, Byeonhan, Tamna, and Usan track Korean plate borders cleanly (keep Liaodong clipped to korea_mask).",
+      "plate_id": "kr_001"
+    },
+    {
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_300_blind_blend.png",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_300_zoom_crops.png",
+      "notes": "Inspected kr_300 blind_blend and zoom_crops: Goguryeo, Lelang, Daifang, Dongye, Baekje, Silla, Gaya, Mahan, Tamna, and Usan follow Korean peninsula black borderlines cleanly across Zooms 1-4.",
+      "plate_id": "kr_300"
+    },
+    {
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_9ju_blind_blend.png",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_9ju_zoom_crops.png",
+      "notes": "Inspected kr_9ju blind_blend and zoom_crops: all 9 Unified Silla provinces (Hanju, Sakju, Myeongju, Ungju, Sangju, Jeonju, Yangju, Gangju, Muju), Balhae, and Tamna align cleanly with zero Jeonju/Gangju exclaves.",
+      "plate_id": "kr_9ju"
+    },
+    {
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_1020_blind_blend.png",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_1020_zoom_crops.png",
+      "notes": "Inspected kr_1020 blind_blend and zoom_crops: Goryeo Cheonri Jangseong northern frontier from Amnok mouth to East Sea against Jurchen/Liao plus west coast islands and Tamna align cleanly.",
+      "plate_id": "kr_1020"
+    },
+    {
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_1270_blind_blend.png",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_1270_zoom_crops.png",
+      "notes": "Inspected kr_1270 blind_blend and zoom_crops: Goryeo, Dongnyeong Prefecture (Yuan), Ssangseong Prefecture (Yuan), Yuan Manchuria, Tamna, and Usan follow plate boundaries accurately across Zooms 1-4.",
+      "plate_id": "kr_1270"
+    },
+    {
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/jp_emishi_7c_blind_blend.png",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/jp_emishi_7c_zoom_crops.png",
+      "notes": "Inspected jp_emishi_7c blind_blend and zoom_crops: clean Tohoku boundary between Asuka-Ritsuryo Japan and Emishi Frontier (7c) plus Seto Inland Sea, Oki, Sado, and Tsushima matching NE 10m coasts.",
+      "plate_id": "jp_emishi_7c"
+    },
+    {
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/jp_emishi_8c_blind_blend.png",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/jp_emishi_8c_zoom_crops.png",
+      "notes": "Inspected jp_emishi_8c blind_blend and zoom_crops: clean northward Emishi retreat boundary across Tsugaru/Shimokita and southern Hokkaido plus crisp Honshu/Shikoku coastal alignment.",
+      "plate_id": "jp_emishi_8c"
+    },
+    {
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_375_svg_blind_blend.png",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_375_svg_zoom_crops.png",
+      "notes": "Re-inspected kr_375_svg blind_blend and zoom_crops: all 1,743 SVG hillshade speckles and Tamna double-ring crater filled cleanly; solid Goguryeo, Baekje, Silla, Gaya, and Tamna polygons align across Zooms 1-4.",
+      "plate_id": "kr_375_svg"
+    },
+    {
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_576_svg_blind_blend.png",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_576_svg_zoom_crops.png",
+      "notes": "Re-inspected kr_576_svg blind_blend and zoom_crops: all 1,760 SVG hillshade speckles and eastern Goguryeo-Silla seam dots eliminated; solid Goguryeo, Silla, Baekje, and Tamna polygons align cleanly across Zooms 1-4.",
+      "plate_id": "kr_576_svg"
+    },
+    {
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_4cmd_blind_blend.png",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_4cmd_zoom_crops.png",
+      "notes": "Re-inspected kr_4cmd blind_blend and zoom_crops: red Han Dynasty border (BC 108) and dashed oval seal cleanly separate Xuantu, Lelang, Lintun, Zhenfan, and Jin Confederacy with zero cream corridor bleed across Zooms 1-4.",
+      "plate_id": "kr_4cmd"
+    },
+    {
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_204_blind_blend.png",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_204_zoom_crops.png",
+      "notes": "Re-inspected kr_204 blind_blend and zoom_crops: Lelang and Daifang split cleanly above Daifang label (Zoom 1), Dongokjeo and Dongye separate cleanly above Ye (Zoom 2), and Ye/Jinhan/Silla/Gaya/Mahan/Baekje/Tamna follow plate borders.",
+      "plate_id": "kr_204"
+    }
+  ],
+  "inspected_overlay_pngs": [
+    {
+      "file": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_375_svg_blind_blend.png",
+      "notes": "Inspected kr_375_svg blind_blend and zoom_crops: 1,743 SVG hillshade speckles and Tamna crater filled cleanly; solid Goguryeo/Baekje/Silla/Gaya/Tamna borders."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_576_svg_blind_blend.png",
+      "notes": "Inspected kr_576_svg blind_blend and zoom_crops: 1,760 SVG hillshade speckles and Goguryeo-Silla seam gaps resolved cleanly across Zooms 1-4."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_4cmd_blind_blend.png",
+      "notes": "Inspected kr_4cmd blind_blend and zoom_crops: 108 BC red Han border and dashed seal cleanly separate Xuantu, Lelang, Lintun, Zhenfan, and Jin without corridor bleed."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_204_blind_blend.png",
+      "notes": "Inspected kr_204 blind_blend and zoom_crops: Lelang/Daifang split above Daifang label, Dongokjeo restored, and Dongye/Ye/Jinhan borders trace black lines crisply."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/jp_yamato_svg_blind_blend.png",
+      "notes": "Inspected jp_yamato_svg blind_blend and zoom_crops: Yamato Kingship polygon aligns crisply across Honshu, Shikoku, northern Kyushu, Sado, and Tsushima."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/jp_provinces_svg_blind_blend.png",
+      "notes": "Inspected jp_provinces_svg blind_blend and zoom_crops: all 67 provinces including Kozuke, Mimasaka, Chiba/Kazusa/Shimosa, and Noto/Kaga/Echizen align without exclaves."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_500_svg_blind_blend.png",
+      "notes": "Inspected kr_500_svg blind_blend and zoom_crops: Goguryeo, Baekje, Silla, Gaya, Tamna, and Usan align along Hangang/Geumgang/Nakdong borders with zero voids."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_9ju_blind_blend.png",
+      "notes": "Inspected kr_9ju blind_blend and zoom_crops: Unified Silla 9 provinces (incl. Jeonju and Gangju), Balhae, and Tamna trace plate borders cleanly with zero exclaves."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_1020_blind_blend.png",
+      "notes": "Inspected kr_1020 blind_blend and zoom_crops: Goryeo Cheonri Jangseong northern frontier from Amnok mouth to East Sea against Jurchen/Liao aligns cleanly."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_1270_blind_blend.png",
+      "notes": "Inspected kr_1270 blind_blend and zoom_crops: Goryeo, Dongnyeong Prefecture (Yuan), Ssangseong Prefecture (Yuan), and Tamna align cleanly across Zooms 1-4."
+    }
+  ],
+  "inspected_visual_pngs": [
+    {
+      "file": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/contact_sheet_1_ancient_medieval.png",
+      "notes": "Inspected -100..1400 AD contact sheet: Han Commanderies, Wei Zhi islands, Kofun Yamato, Ritsuryo 68 kuni (zero 1828 retrofits), and Joseon Paldo render cleanly."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/contact_sheet_2_earlymodern_colonial.png",
+      "notes": "Inspected 1600..1930 AD contact sheet: Tokugawa + Joseon enumerations attach in 1600/1700, Amami shifts from Ryukyu to Satsuma post-1609, and Meiji 1880/1900 transitions hold."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/contact_sheet_3_modern_2026.png",
+      "notes": "Inspected 1940..2026 AD contact sheet: 1945/1953 Korean armistice, Busan/Incheon/Daegu/Sejong splits, Gunwi 2023 transfer, and zero South Pyongan/Gunma/Chiba/Ishikawa exclaves."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/qa_CASTLE_-100.png",
+      "notes": "Inspected -100 AD QA: Xuantu, Lelang, Lintun, Zhenfan Commanderies and Jin Confederacy cleanly fill Korea while pre-state Japan remains uid=0."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/qa_CASTLE_0.png",
+      "notes": "Inspected 0 AD QA: Lelang Commandery carries Hanshu 2 AD population 406,748 alongside 12 Samhan/Okjeo/Dongye/Goguryeo/Tamna units while Yayoi Japan remains uid=0."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/qa_CASTLE_200.png",
+      "notes": "Inspected 200 AD QA: Lelang and Daifang Commanderies, Dongokjeo, Dongye, Ye, and Samhan pair with OHM Tsushima/Ikikoku and Ryukyu while mainland Wa stays uid=0."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/qa_CASTLE_400.png",
+      "notes": "Inspected 400 AD QA: Yamato Kingship, Emishi, Kumaso-Hayato, and Ryukyu pair with solid Goguryeo, Baekje, Silla, Gaya, and Tamna polygons (zero hillshade holes)."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/qa_CASTLE_700.png",
+      "notes": "Inspected 700 AD QA: OHM+SVG Ritsuryo kuni with pre-718 mergers (Echizen incl. Noto/Kaga, Bizen incl. Mimasaka) and Emishi 7c line pair with Unified Silla 9-ju + Balhae."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/qa_CASTLE_1600.png",
+      "notes": "Inspected 1600 AD QA: 79/79 units enumerated (12,937,856 total), Gyeonggi-do pinhole around Hanseong-bu healed, Matsumae Oshima mapped, and Amami still in JP_RYUKYU."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/qa_CASTLE_1700.png",
+      "notes": "Inspected 1700 AD QA: 79/79 units enumerated (29,409,624 total), Amami islands transferred into Satsuma Province, and zero Kozuke/Mimasaka/Hwanghae-do inland exclaves."
+    }
+  ],
+  "plate_audits": [
+    {
+      "audited_at": "2026-12-02T22:02:33.853Z",
+      "auditor_id": "4aade6f7-2760-423e-8ff4-54e27b4b2daa",
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/jp_yamato_svg_blind_blend.png",
+      "iterations": 1,
+      "notes": "Inspected jp_yamato_svg blind_blend and zoom_crops: Yamato Kingship polygon aligns crisply across Honshu, Seto Inland Sea, Shikoku, northern Kyushu, Sado, and Tsushima with clean Suwa-Emishi and Kumaso-Hayato boundaries.",
+      "plate_id": "jp_yamato_svg",
+      "status": "PASS",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/jp_yamato_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-02T22:02:51.186Z",
+      "auditor_id": "4aade6f7-2760-423e-8ff4-54e27b4b2daa",
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/jp_provinces_svg_blind_blend.png",
+      "iterations": 1,
+      "notes": "Inspected jp_provinces_svg blind_blend and zoom_crops: all 67 provinces including Kozuke, Mimasaka, Chiba/Kazusa/Shimosa, Kaga/Noto/Echizen, and Mutsu/Dewa align cleanly with zero inland exclaves or holes.",
+      "plate_id": "jp_provinces_svg",
+      "status": "PASS",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/jp_provinces_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-02T22:03:03.835Z",
+      "auditor_id": "4aade6f7-2760-423e-8ff4-54e27b4b2daa",
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_500_svg_blind_blend.png",
+      "iterations": 1,
+      "notes": "Inspected kr_500_svg blind_blend and zoom_crops: Goguryeo, Baekje, Silla, Gaya, Tamna, and Usan align cleanly along Hangang/Geumgang/Nakdong borders with zero interior hillshade holes or exclaves.",
+      "plate_id": "kr_500_svg",
+      "status": "PASS",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_500_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-02T22:03:22.725Z",
+      "auditor_id": "4aade6f7-2760-423e-8ff4-54e27b4b2daa",
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_001_blind_blend.png",
+      "iterations": 1,
+      "notes": "Inspected kr_001 blind_blend and zoom_crops: Lelang, Dongokjeo, Bukokjeo, Gaema, Guda, Dongye, Baekje, Mahan, Jinhan, Silla, Byeonhan, Tamna, and Usan track Korean plate borders cleanly (keep Liaodong clipped to korea_mask).",
+      "plate_id": "kr_001",
+      "status": "PASS",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_001_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-02T22:03:57.740Z",
+      "auditor_id": "4aade6f7-2760-423e-8ff4-54e27b4b2daa",
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_300_blind_blend.png",
+      "iterations": 1,
+      "notes": "Inspected kr_300 blind_blend and zoom_crops: Goguryeo, Lelang, Daifang, Dongye, Baekje, Silla, Gaya, Mahan, Tamna, and Usan follow Korean peninsula black borderlines cleanly across Zooms 1-4.",
+      "plate_id": "kr_300",
+      "status": "PASS",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_300_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-02T22:04:10.543Z",
+      "auditor_id": "4aade6f7-2760-423e-8ff4-54e27b4b2daa",
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_9ju_blind_blend.png",
+      "iterations": 1,
+      "notes": "Inspected kr_9ju blind_blend and zoom_crops: all 9 Unified Silla provinces (Hanju, Sakju, Myeongju, Ungju, Sangju, Jeonju, Yangju, Gangju, Muju), Balhae, and Tamna align cleanly with zero Jeonju/Gangju exclaves.",
+      "plate_id": "kr_9ju",
+      "status": "PASS",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_9ju_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-02T22:04:23.457Z",
+      "auditor_id": "4aade6f7-2760-423e-8ff4-54e27b4b2daa",
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_1020_blind_blend.png",
+      "iterations": 1,
+      "notes": "Inspected kr_1020 blind_blend and zoom_crops: Goryeo Cheonri Jangseong northern frontier from Amnok mouth to East Sea against Jurchen/Liao plus west coast islands and Tamna align cleanly.",
+      "plate_id": "kr_1020",
+      "status": "PASS",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_1020_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-02T22:04:38.303Z",
+      "auditor_id": "4aade6f7-2760-423e-8ff4-54e27b4b2daa",
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_1270_blind_blend.png",
+      "iterations": 1,
+      "notes": "Inspected kr_1270 blind_blend and zoom_crops: Goryeo, Dongnyeong Prefecture (Yuan), Ssangseong Prefecture (Yuan), Yuan Manchuria, Tamna, and Usan follow plate boundaries accurately across Zooms 1-4.",
+      "plate_id": "kr_1270",
+      "status": "PASS",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_1270_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-02T22:04:49.703Z",
+      "auditor_id": "4aade6f7-2760-423e-8ff4-54e27b4b2daa",
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/jp_emishi_7c_blind_blend.png",
+      "iterations": 1,
+      "notes": "Inspected jp_emishi_7c blind_blend and zoom_crops: clean Tohoku boundary between Asuka-Ritsuryo Japan and Emishi Frontier (7c) plus Seto Inland Sea, Oki, Sado, and Tsushima matching NE 10m coasts.",
+      "plate_id": "jp_emishi_7c",
+      "status": "PASS",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/jp_emishi_7c_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-02T22:05:01.853Z",
+      "auditor_id": "4aade6f7-2760-423e-8ff4-54e27b4b2daa",
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/jp_emishi_8c_blind_blend.png",
+      "iterations": 1,
+      "notes": "Inspected jp_emishi_8c blind_blend and zoom_crops: clean northward Emishi retreat boundary across Tsugaru/Shimokita and southern Hokkaido plus crisp Honshu/Shikoku coastal alignment.",
+      "plate_id": "jp_emishi_8c",
+      "status": "PASS",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/jp_emishi_8c_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-02T22:29:11.041Z",
+      "auditor_id": "4aade6f7-2760-423e-8ff4-54e27b4b2daa",
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_375_svg_blind_blend.png",
+      "iterations": 2,
+      "notes": "Re-inspected kr_375_svg blind_blend and zoom_crops: all 1,743 SVG hillshade speckles and Tamna double-ring crater filled cleanly; solid Goguryeo, Baekje, Silla, Gaya, and Tamna polygons align across Zooms 1-4.",
+      "plate_id": "kr_375_svg",
+      "status": "PASS",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_375_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-02T22:29:30.685Z",
+      "auditor_id": "4aade6f7-2760-423e-8ff4-54e27b4b2daa",
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_576_svg_blind_blend.png",
+      "iterations": 2,
+      "notes": "Re-inspected kr_576_svg blind_blend and zoom_crops: all 1,760 SVG hillshade speckles and eastern Goguryeo-Silla seam dots eliminated; solid Goguryeo, Silla, Baekje, and Tamna polygons align cleanly across Zooms 1-4.",
+      "plate_id": "kr_576_svg",
+      "status": "PASS",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_576_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-02T22:29:51.577Z",
+      "auditor_id": "4aade6f7-2760-423e-8ff4-54e27b4b2daa",
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_4cmd_blind_blend.png",
+      "iterations": 2,
+      "notes": "Re-inspected kr_4cmd blind_blend and zoom_crops: red Han Dynasty border (BC 108) and dashed oval seal cleanly separate Xuantu, Lelang, Lintun, Zhenfan, and Jin Confederacy with zero cream corridor bleed across Zooms 1-4.",
+      "plate_id": "kr_4cmd",
+      "status": "PASS",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_4cmd_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-02T22:30:12.169Z",
+      "auditor_id": "4aade6f7-2760-423e-8ff4-54e27b4b2daa",
+      "blind_overlay": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_204_blind_blend.png",
+      "iterations": 2,
+      "notes": "Re-inspected kr_204 blind_blend and zoom_crops: Lelang and Daifang split cleanly above Daifang label (Zoom 1), Dongokjeo and Dongye separate cleanly above Ye (Zoom 2), and Ye/Jinhan/Silla/Gaya/Mahan/Baekje/Tamna follow plate borders.",
+      "plate_id": "kr_204",
+      "status": "PASS",
+      "zoom_crops": "f:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_204_zoom_crops.png"
+    }
+  ],
+  "plate_manifest": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/plate_manifest.json5",
+  "region": "CASTLE",
+  "round": 1,
+  "schema_version": "8.0_harbinger_vlm",
+  "status": "APPROVED",
+  "traced_overlays": [
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\jp_yamato_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 6,
+      "native_hr_resolution": [
+        1974,
+        1794
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 5.739,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\jp_yamato_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/jp_yamato_svg_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-02T22:33:29.305Z",
+      "year": 400,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\jp_yamato_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\jp_provinces_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 7,
+      "native_hr_resolution": [
+        1407,
+        1295
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 6.624,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\jp_provinces_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/jp_provinces_svg_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-02T22:33:29.689Z",
+      "year": 701,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\jp_provinces_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_375_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 8,
+      "native_hr_resolution": [
+        1968,
+        1800
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 8.483,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_375_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_375_svg_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-02T22:33:30.051Z",
+      "year": 375,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_375_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_500_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 8,
+      "native_hr_resolution": [
+        2272,
+        1800
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 8.03,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_500_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_500_svg_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-02T22:33:30.403Z",
+      "year": 500,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_500_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_576_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 8,
+      "native_hr_resolution": [
+        1968,
+        1800
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 8.329,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_576_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_576_svg_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-02T22:33:30.982Z",
+      "year": 600,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_576_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_4cmd_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 11,
+      "native_hr_resolution": [
+        2354,
+        1749
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 17.66,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_4cmd_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_4cmd_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\harbinger\\kr_4cmd\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-02T22:33:31.285Z",
+      "year": -100,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_4cmd_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_001_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 5,
+      "native_hr_resolution": [
+        1185,
+        1180
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 5.171,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_001_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_001_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\harbinger\\kr_001\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-02T22:33:31.683Z",
+      "year": 1,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_001_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_204_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 5,
+      "native_hr_resolution": [
+        1185,
+        1180
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 5.171,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_204_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_204_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\harbinger\\kr_204\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-02T22:33:32.050Z",
+      "year": 204,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_204_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_300_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 5,
+      "native_hr_resolution": [
+        1185,
+        1180
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 5.171,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_300_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_300_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\harbinger\\kr_300\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-02T22:33:32.389Z",
+      "year": 300,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_300_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_9ju_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 6,
+      "native_hr_resolution": [
+        1164,
+        1164
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 6.163,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_9ju_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_9ju_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\harbinger\\kr_9ju\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-02T22:33:32.781Z",
+      "year": 700,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_9ju_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_1020_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 12,
+      "native_hr_resolution": [
+        2316,
+        2364
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 11.552,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_1020_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_1020_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\harbinger\\kr_1020\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-02T22:33:33.126Z",
+      "year": 1020,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_1020_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_1270_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 12,
+      "native_hr_resolution": [
+        2316,
+        2364
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 11.538,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_1270_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/kr_1270_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\harbinger\\kr_1270\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-02T22:33:33.443Z",
+      "year": 1270,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\kr_1270_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\jp_emishi_7c_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 4,
+      "native_hr_resolution": [
+        1080,
+        760
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 3.552,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\jp_emishi_7c_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/jp_emishi_7c_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\harbinger\\jp_emishi_7c\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-02T22:33:33.818Z",
+      "year": 750,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\jp_emishi_7c_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\jp_emishi_8c_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 4,
+      "native_hr_resolution": [
+        1080,
+        760
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 3.572,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\jp_emishi_8c_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/georef/jp_emishi_8c_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\harbinger\\jp_emishi_8c\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-02T22:33:34.123Z",
+      "year": 800,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\CASTLE\\_shared\\subadmin_hgis\\georef\\jp_emishi_8c_zoom_crops.png"
+    }
+  ],
+  "verified_by_separate_auditor": true,
+  "worker_conv_id": "46430562-e4ba-4bf8-9c69-c5b268df83fd",
+  "worker_role": "viscount_subadmin_worker"
+}

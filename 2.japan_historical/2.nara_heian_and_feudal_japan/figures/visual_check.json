@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "verified_at_gmt0": "2026-11-20T06:42:30Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_nara_heian_and_feudal_japan_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Albers Equal-Area vector map of 11 Ritsuryo/feudal circuits plus Pacific Ryukyu/Okinawa inset: 678 settlements plotted cleanly with 8 non-overlapping white-boxed callouts (Kyoto 304,8k, Tokyo 150k, Hiraizumi 85k, Hamamatsu 57,7k, Toyota 57,7k, Kanazawa 49,4k, Tsu 42,4k, Mito 42k) and clean 4-column legend."
+    },
+    {
+      "file": "fig2_nara_heian_and_feudal_japan_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panels A and B (650AD to 1603AD): Tokaido Circuit leads up to 2,88M ahead of Kinai (1,78M) and Saikaido (1,53M); Panel B captures the 735-737AD Tenpyo smallpox drop (5,4M to 4,0M), the 1280AD famine/Mongol dip, and the late-mediaeval rise to 12,27M inside +/-8% bands."
+    },
+    {
+      "file": "fig3_nara_heian_and_feudal_japan_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A share stackplot (650AD-1603AD) showing steady Tokaido and Tohoku expansion alongside Kinai/Saikaido stability, and Panel B paired Peak vs Terminal bars (Tokaido 2,88M, Kinai 1,78M, Saikaido 1,53M, Tosando 1,35M, Tohoku 1,29M, Ryukyu 98,2k) with ample headroom."
+    },
+    {
+      "file": "fig4_nara_heian_and_feudal_japan_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A log-log rank-size scatter (n=678, human log ticks 1k-100k) and Panel B Leading 15 Settlements (Kyoto 304,8k, Osaka 200k, Tokyo 150k, Hiraizumi 85k, Nara 84,4k, Sakai 65k, followed by secondary castle and post towns at 57,7k) with crisp spacing and zero clipping."
+    }
+  ],
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

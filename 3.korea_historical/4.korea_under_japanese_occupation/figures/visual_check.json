@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "verified_at_gmt0": "2026-11-20T06:44:00Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_korea_under_japanese_occupation_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Albers Equal-Area vector map of 13 colonial Korean provinces: 581 settlements cleanly rendered with 8 clear white-boxed callouts (Seoul 935,5k, Pyongyang 310k, Busan 281,2k, Daegu 205k, Chongjin 197,9k, Hamhung 118,1k, Sinuiju 117,5k, Wonsan 111k) and 4-column bottom legend."
+    },
+    {
+      "file": "fig2_korea_under_japanese_occupation_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panels A and B (1905AD to 1945AD): Gyeonggi-do surges past South Jeolla and North Gyeongsang after 1930AD to reach 3,14M while North Pyongan and South Hamgyong expand strongly; Panel B climbs monotonically from 17,25M to 25,95M inside +/-8% bounds."
+    },
+    {
+      "file": "fig3_korea_under_japanese_occupation_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A stacked share evolution (1905-1945AD) and Panel B paired Peak vs Terminal horizontal bars across leading colonial provinces (Gyeonggi-do 3,14M, South Jeolla and Jeju 2,8M, North Gyeongsang 2,69M, South Gyeongsang 2,47M, Gangwon-do 1,92M, Hwanghae-do 1,92M, North Pyongan 1,89M, South Hamgyong 1,89M)."
+    },
+    {
+      "file": "fig4_korea_under_japanese_occupation_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A log-log rank-size scatter (n=581, clean human log ticks 1k-1M) and Panel B Leading 15 Settlements (Seoul 935,5k, Pyongyang 310k, Busan 281,2k, Incheon 215k, Daegu 205k, Chongjin 197,9k, Hamhung 118,1k, Sinuiju 117,5k, Wonsan 111k, Gwangju 85k, Haeju 82,5k, Kaesong 81,3k, Nampo 80,8k, Jeonju 76,9k, Daejeon 75k)."
+    }
+  ],
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

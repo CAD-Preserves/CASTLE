@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "verified_at_gmt0": "2026-11-20T06:45:00Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_north_korea_after_1953_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Albers Equal-Area vector map of 11 DPRK provincial and municipal divisions (including Pyongyang and Rason): 208 UNFPA 2008 si/kun and GeoNames towns cleanly plotted with 8 clear boxed callouts (Pyongyang 2,39M, Nampo 782,4k, Hamhung 670k, Chongjin 582,5k, Sinuiju 369k, Wonsan 362,9k, Sariwon 299,9k, Kaechon 289,9k)."
+    },
+    {
+      "file": "fig2_north_korea_after_1953_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panels A and B (1953AD to 2026AD): South Pyongan leads up to 4,69M ahead of South Hamgyong (3,55M) and Pyongyang (3,47M); Panel B aggregate expands from 8,49M to 21,21M (1993), moderates across the 1995-2000 Arduous March, hits 24,05M (2008) and reaches 26,65M (2026)."
+    },
+    {
+      "file": "fig3_north_korea_after_1953_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A stackplot showing Pyongyang share expansion alongside stable Pyongan and Hamgyong shares, and Panel B paired Peak vs Terminal bars (Pyongan-namdo 4,69M, Hamgyong-namdo 3,55M, Pyongyang 3,47M, Pyongan-bukto 3,16M, Hwanghae-namdo 2,67M, Hamgyong-bukto 2,46M, Hwanghae-bukto 2,38M, Kangwon-do 1,71M, Chagang-do 1,5M, Ryanggang 831,9k)."
+    },
+    {
+      "file": "fig4_north_korea_after_1953_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A log-log rank-size curve (n=208, clean human log ticks 10k-1M) and Panel B Leading 15 Settlements (Pyongyang 2,39M, Nampo 782,4k, Hamhung 670k, Chongjin 582,5k, Hungnam 382,3k, Sinuiju 369k, Wonsan 362,9k, Mangyongdae-ri 355,4k, Sariwon 299,9k, Kaechon 289,9k, Kanggye 278,4k, Sunchon 277k, Haeju 266,9k, Tanchon 266,1k, Tokchon 232,6k)."
+    }
+  ],
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

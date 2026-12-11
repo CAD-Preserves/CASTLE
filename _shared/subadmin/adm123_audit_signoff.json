@@ -1,0 +1,529 @@
+{
+  "approved_at": "2026-12-07T04:18:47.361Z",
+  "auditor_conv_id": "614ded36-972f-458c-a008-4e09072f2919",
+  "auditor_role": "viscount_adm123_auditor",
+  "layers_verified": [
+    {
+      "adm_level": 1,
+      "layer_id": "kr_ancient_plates",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1000.png"
+      ],
+      "recorded_at": "2026-12-07T03:17:42.186Z",
+      "source": "Three Kingdoms / Unified Silla Plates + Han Commanderies / Samhan",
+      "tier": "svg_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "jp_provinces_svg",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1000.png"
+      ],
+      "recorded_at": "2026-12-07T03:17:42.370Z",
+      "source": "Ritsuryo 68 Kuni Historical Provinces (pre-1600 SVG)",
+      "tier": "svg_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "jp_chosen_meiji_ohm",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1870.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1920.png"
+      ],
+      "recorded_at": "2026-12-07T03:17:42.573Z",
+      "source": "OpenHistoricalMap / Harvard CHGIS Meiji Prefectures & 13-do Chosen (1872-1944)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "castle_modern_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1950.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1980.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_2000.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_2024.png"
+      ],
+      "recorded_at": "2026-12-07T03:17:42.665Z",
+      "source": "MLIT N03 Japan Prefectures + GADM 4.1 / OHM ROK & DPRK ADM1 (1945-2026)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "jp_kr_pre45_adm2_ohm",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1920.png"
+      ],
+      "recorded_at": "2026-12-07T03:17:42.859Z",
+      "source": "OpenHistoricalMap Pre-1945 Gun/Bu/Shi & Meiji Districts (1872-1944)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "castle_modern_adm2",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1950.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1980.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_2000.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_2024.png"
+      ],
+      "recorded_at": "2026-12-07T03:17:42.949Z",
+      "source": "MLIT N03 Japan Gun/Cities + GADM 4.1 ROK Sigungu & DPRK Counties (1945-2026)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "jp_modern_adm3_mlit",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_1950.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_1980.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_2000.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_2024.png"
+      ],
+      "recorded_at": "2026-12-07T03:17:43.136Z",
+      "source": "MLIT N03 2021 Japan Shichoson / Municipalities & Special Wards (1945-2026)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "kr_modern_adm3_gadm",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_1950.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_1980.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_2000.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_2024.png"
+      ],
+      "recorded_at": "2026-12-07T03:17:43.227Z",
+      "source": "GADM 4.1 South Korea Eup/Myeon/Dong (3,503 units, 1945-2026); DPRK ADM3 unattested",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "kr_plates_and_svgs",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1000.png"
+      ],
+      "recorded_at": "2026-12-07T03:19:50.030Z",
+      "source": "Historical Atlas of Korea (Han Commanderies, Samhan, Three Kingdoms, Unified Silla 9-ju, Goryeo Frontier); Historical Atlas of Northeast Asia",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "ohm_jp_meiji_and_ne10m_pref",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1920.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1950.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1980.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_2000.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_2024.png"
+      ],
+      "recorded_at": "2026-12-07T03:19:50.332Z",
+      "source": "OpenHistoricalMap (Meiji Prefectural Boundaries) & Natural Earth 10m / MLIT N03 Japan Prefectures",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "mlit_jp_n03_adm2",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1950.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1980.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_2000.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_2024.png"
+      ],
+      "recorded_at": "2026-12-07T03:19:50.672Z",
+      "source": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT N03-21, 2021) Gun/Cities; e-Stat 1950-2025 (Nara homonym fixed)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "geoboundaries_kr_kp_adm2",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1950.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1980.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_2000.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_2024.png"
+      ],
+      "recorded_at": "2026-12-07T03:19:50.793Z",
+      "source": "geoBoundaries South Korea & North Korea ADM2 Boundaries; KOSIS 1980-2025 (Jeju/homonym fix) & DPRK CSB 2008 constrained 1993-2025",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "mlit_jp_n03_adm3",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_1950.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_1980.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_2000.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_2024.png"
+      ],
+      "recorded_at": "2026-12-07T03:19:51.047Z",
+      "source": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT N03-21, 2021) Shichoson Municipal Boundaries; Statistics Bureau of Japan 1950-2025",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "gadm_rok_adm3",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_1950.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_1980.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_2000.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_2024.png"
+      ],
+      "recorded_at": "2026-12-07T03:19:51.169Z",
+      "source": "GADM 4.1 South Korea ADM3 Eup/Myeon/Dong Boundaries; KOSIS 2010-2025 + parent-constrained 1980-2009",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "kr_goryeo_joseon_ohm",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1000.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1600.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1700.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1750.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1850.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1870.png"
+      ],
+      "recorded_at": "2026-12-07T04:05:51.398Z",
+      "source": "OpenHistoricalMap Goryeo & Joseon Paldo (918-1896)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "jp_tokugawa_chgis",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1600.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1700.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1750.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1850.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1870.png"
+      ],
+      "recorded_at": "2026-12-07T04:05:51.713Z",
+      "source": "Harvard CHGIS Tokugawa Kuni + Matsumae Wajinchi (1600-1798) / Ezo Magistracy (1799-1871) + MLIT Ryukyu/Amami (1600-1871)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "chgis_tokugawa_kuni",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1600.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1700.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1750.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1850.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1870.png"
+      ],
+      "recorded_at": "2026-12-07T04:05:51.868Z",
+      "source": "Harvard CHGIS Japan Tokugawa Kuni + Matsumae Oshima Wajinchi (1600-1798) / Ezo Magistracy (1799-1871) + MLIT Ryukyu/Amami (1600-1871)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "ohm_korea_dynastic_modern",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1000.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1600.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1700.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1750.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1850.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1870.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1920.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1950.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1980.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_2000.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_2024.png"
+      ],
+      "recorded_at": "2026-12-07T04:05:51.997Z",
+      "source": "OpenHistoricalMap (Goryeo, Joseon Paldo with Hojeok 1600-1870, Chosen 13-do, Post-1945 ROK & DPRK Provinces incl. Pyongyang/Busan/Nampo/Rason)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "jp_tokugawa_han_chgis",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1700.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1750.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1850.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1870.png"
+      ],
+      "recorded_at": "2026-12-07T04:05:52.143Z",
+      "source": "Harvard CHGIS 1664 Tokugawa Daimyo Domains (204 Han, 1664-1871; _parse_int_cell space/footnote split fixed)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "chgis_tokugawa_han_1664",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1700.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1750.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1850.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1870.png"
+      ],
+      "recorded_at": "2026-12-07T04:05:52.317Z",
+      "source": "Harvard CHGIS Japan Tokugawa Daimyo Domains 1664 (doi:10.7910/DVN/2CVTR0; _parse_int_cell space/footnote split fixed + domain guards)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "ohm_pre45_castle_adm2",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1600.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1700.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1750.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1850.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1870.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1920.png"
+      ],
+      "recorded_at": "2026-12-07T04:05:52.569Z",
+      "source": "OpenHistoricalMap Pre-1945 County, Gun and Bu Boundaries (Tier-1 HGIS)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "jp_kr_pre45_adm3_ohm",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_1000.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_1750.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_1850.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_1870.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_1920.png"
+      ],
+      "recorded_at": "2026-12-07T04:05:52.714Z",
+      "source": "OpenHistoricalMap Heian-kyo, Okishinden Mura (1707-1871), Keijo 8-Gu & Pre-1945 Meiji Mura/Cho (794-1944)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "ohm_pre45_castle_adm3",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_1000.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_1750.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_1850.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_1870.png",
+        "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_1920.png"
+      ],
+      "recorded_at": "2026-12-07T04:05:52.871Z",
+      "source": "OpenHistoricalMap Pre-1945 Municipal, Okishinden Mura (1707-1871), and Keijo-Gu Boundaries (Tier-1 HGIS)",
+      "tier": "hgis_vector"
+    }
+  ],
+  "protocol_version": "9.0_adm123_swarm",
+  "region": "CASTLE",
+  "round": 3,
+  "status": "APPROVED",
+  "summary_notes": [
+    {
+      "note": "Round 3 approved: all 23 recorded layers across ADM1, ADM2, and ADM3 verified clean across labelled vector PNGs and per-level qa_adm raster plots, 1850 Saga Domain (423202.0) and 8 Hizen sister domains restored via _parse_int_cell fix and domain ceiling guards, subadmin_mass_conservation_audit.json regenerated (mass_conservation_passed=true, worst_unit_rel_err=5.647e-8), adm_level_attestation.json aligned for 1707-1871 ADM3, and E_audit_and_spotcheck, audit_areal_masks, and G_audit_adm_comprehensiveness all exit 0."
+    }
+  ],
+  "verified_by_separate_auditor": true,
+  "visual_audits": [
+    {
+      "audited_at": "2026-12-07T01:25:09.798Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "kr_plates_and_svgs",
+      "notes": "1000 AD Goryeo Paeseo Frontier and Sakbang Circuit cleanly align with traced Cheonri Jangseong Jurchen border leaving northern frontier uid=0 and Tamna State on Jeju.",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1000.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T01:25:35.265Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "ohm_jp_meiji_and_ne10m_pref",
+      "notes": "All 47 Japanese prefectures from 1920-2024 render crisply with Amami in Kagoshima, Okinawa enumerated across 1920-2024, and Northern Territories excluded post-1945.",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1950.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T01:25:50.383Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "ohm_pre45_castle_adm2",
+      "notes": "Tier-1 pre-1945 OHM Gun/Bu/Mok units (Jejumok, Yeongdeok-hyeon 1600-1870; 39 units incl. Uljin-gun 1914, Pusan, Natori District 1894 in 1920) remain honestly sparse without modern retrofitting.",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1920.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T01:26:08.942Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "ohm_pre45_castle_adm3",
+      "notes": "Pre-1945 Tier-1 OHM ADM3 units (Heian-kyo in 1000, Hayashima-Okishinden in 1870, and 118 Mura/Towns incl. Osawa and Shichikashuku Village in 1920) render accurately with zero modern retrofitting.",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_1920.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T01:26:15.740Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "mlit_jp_n03_adm3",
+      "notes": "MLIT N03-21 Shichoson (1,721 municipalities across Japan including Okinawa/Hokkaido) render crisply with accurate coastlines and full 2000 and 2024 enumerations (Hamamatsu, Kagoshima, Miyakojima).",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:30:23.457Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "jp_provinces_svg",
+      "notes": "Round 2 verified: 1000 AD Honshu interior Noto-Kaga-Etchu hole healed in CASTLE_adm1_1000.png and qa_adm1_1000.png with crisp borders.",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1000.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:30:36.993Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "chgis_tokugawa_kuni",
+      "notes": "Round 2 verified: 1700 AD Matsumae confined to Oshima Wajinchi and Ryukyu/Amami islands cleanly rendered and enumerated in 1600-1870.",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1700.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:30:47.277Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "ohm_korea_dynastic_modern",
+      "notes": "Round 2 verified: Joseon Paldo enumerated 1600-1870 and Pyongyang-Busan-Nampo Direct-Controlled Cities enumerated in 1980-2024 ADM1 plots.",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:31:01.022Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "mlit_jp_n03_adm2",
+      "notes": "Round 2 verified: MLIT N03-21 Japan ADM2 fully enumerated across 1950-2024 including 1980 (819/819 units in qa_adm2_1980.png) with Nara reconciled.",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1980.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:31:12.239Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "geoboundaries_kr_kp_adm2",
+      "notes": "Round 2 verified: South and North Korea ADM2 counties fully enumerated across 1980-2024 (1519/1521 in CASTLE_adm2_2024.png, 819/819 in qa_adm2_2024.png).",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:31:22.966Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "gadm_rok_adm3",
+      "notes": "Round 2 verified: GADM 4.1 South Korea ADM3 Eup/Myeon/Dong units enumerated in 1980-2024 (5149/5224 in CASTLE_adm3_2000.png, 2607/2620 in qa_adm3_2000.png).",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_2000.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:31:59.555Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "castle_modern_adm1",
+      "notes": "Round 2 verified: per-level ADM1 raster qa_adm1_2024.png cleanly shades all Japan 47 prefectures plus ROK and DPRK provinces including Pyongyang.",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/qa_adm1_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:32:10.824Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "castle_modern_adm2",
+      "notes": "Round 2 verified: per-level ADM2 raster qa_adm2_2024.png renders 819/819 enumerated units (pop=113,512,732) across Japan, ROK, and DPRK.",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/qa_adm2_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:32:22.388Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "kr_modern_adm3_gadm",
+      "notes": "Round 2 verified: per-level ADM3 raster qa_adm3_2024.png renders 2620 units (2564 enumerated, pop=111,528,173) across Japan and ROK.",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/qa_adm3_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:11:57.169Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "chgis_tokugawa_han_1664",
+      "notes": "Round 3 verified: 204 Tokugawa Daimyo Domains cleanly rendered and _parse_int_cell plus domain ceiling guards resolved across 1670-1871.",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1700.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:12:12.365Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "chgis_tokugawa_han_1664",
+      "notes": "Round 3 verified: 1850 Saga Domain fixed to 423202.0 and Hizen sister domains restored (Karatsu 74530, Hirado 59140, Shimabara 39427, Goto 9857) in subadmin_adm2_meta_1850.json.",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1870.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:12:28.765Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "jp_tokugawa_han_chgis",
+      "notes": "Round 3 verified: 204 Tokugawa Daimyo Domains cleanly rendered and _parse_int_cell plus domain ceiling guards resolved across 1670-1871.",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1700.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:12:51.693Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "jp_tokugawa_han_chgis",
+      "notes": "Round 3 verified: 1850 CASTLE_adm2_1850.png and qa_adm2_1850.png show Saga Domain 423202.0 and Hizen sister domains balanced (pop=16,878,892, rel_diff=0.08426).",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1850.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:13:10.838Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "chgis_tokugawa_han_1664",
+      "notes": "Round 3 verified: 1850 ADM2 raster qa_adm2_1850.png renders 141 units (enum=135, pop=16,878,892) with Saga Domain 423202.0 and balanced Hizen density.",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/qa_adm2_1850.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:13:35.762Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "jp_tokugawa_chgis",
+      "notes": "Round 3 verified: 1750 Matsumae Wajinchi and 1850 Ezo Magistracy plus 68 Tokugawa Kuni and Ryukyu/Amami render crisply with 80/80 units enumerated.",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1850.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:14:18.022Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "kr_ancient_plates",
+      "notes": "Verified in Round 2-3: 1000 AD Korean Peninsula Goryeo Paeseo Frontier, Sakbang Circuit, and Tamna State render crisply alongside 68 Kuni.",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1000.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:14:36.041Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "jp_chosen_meiji_ohm",
+      "notes": "Verified in Round 2-3: 1870-1944 Meiji prefectures and 13-do Chosen provinces render cleanly with complete censuses across 1920 and 1870.",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1920.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:14:50.470Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "jp_kr_pre45_adm2_ohm",
+      "notes": "Verified in Round 2-3: 1920 pre-1945 Tier-1 OHM Gun/Bu/Shi units (39 divisions) render accurately without modern border retrofitting.",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm2/CASTLE_adm2_1920.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:15:04.558Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "jp_modern_adm3_mlit",
+      "notes": "Verified in Round 2-3: MLIT N03-21 Japan Shichoson ADM3 municipalities render crisply with 1950-2024 census enumerations (5058/5224 CASTLE ADM3 enumerated in 2024).",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:15:17.853Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "kr_goryeo_joseon_ohm",
+      "notes": "Round 3 verified: Joseon Paldo (80/80 divisions enumerated across CASTLE ADM1 1750 and 1850) renders crisply in CASTLE_adm1_1850.png and qa_adm1_1850.png.",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm1/CASTLE_adm1_1850.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:15:31.304Z",
+      "auditor_id": "614ded36-972f-458c-a008-4e09072f2919",
+      "layer_id": "jp_kr_pre45_adm3_ohm",
+      "notes": "Round 3 verified: OHM Heian-kyo (1000), Okishinden Mura (1750/1850/1870), and Meiji Mura/Cho (1920) render accurately and match adm_level_attestation.json.",
+      "png": "histmap/1.data_raw/population_regional/CASTLE/_shared/subadmin/qa_visuals/adm3/CASTLE_adm3_1850.png",
+      "status": "PASS"
+    }
+  ],
+  "worker_conv_id": "b2f1688e-e433-4c47-962b-46e7c1947ceb"
+}

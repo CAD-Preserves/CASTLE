@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "verified_at_gmt0": "2026-11-20T06:44:00Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_korean_division_and_korean_war_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Albers Equal-Area vector map of 13 partitioned 1945-1953 Korean territories (including Busan Perimeter and partitioned Gangwon/Hwanghae zones): 581 settlements plotted with 8 clear non-overlapping callouts (Seoul 1,45M, Busan 940k, Pyongyang 460k, Daegu 450k, Gwangju 201,9k, Chongjin 180,5k, Hamhung 165k, Daejeon 150k)."
+    },
+    {
+      "file": "fig2_korean_division_and_korean_war_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panels A and B (1945AD to 1953AD): Panel A starkly resolves the 1951 wartime refugee inversion as Busan Perimeter surges to 4,02M while Seoul-Incheon-Gyeonggi drops sharply to 3,12M before partial 1953 recovery; Panel B tracks post-liberation surge to 30,26M (1950) and war contraction to 28,94M (1953)."
+    },
+    {
+      "file": "fig3_korean_division_and_korean_war_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A stackplot showing the wartime southward share shift into Busan Perimeter and Daegu during 1950-1953 and Panel B paired Peak vs Terminal bars (Jeolla 5,2M, Seoul-Incheon-Gyeonggi 4,19M, Busan Perimeter 4,02M, North Gyeongsang-Daegu 3,52M, Chungcheong 3,27M, Pyongyang-South Pyongan 2,07M)."
+    },
+    {
+      "file": "fig4_korean_division_and_korean_war_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A log-log rank-size curve (n=581, clean human log ticks 1k-1M) and Panel B Leading 15 Settlements (Seoul 1,45M, Busan 940k, Pyongyang 460k, Daegu 450k, Incheon 265,8k, Gwangju 201,9k, Chongjin 180,5k, Hamhung 165k, Daejeon 150k, Jeonju 132,5k, Sinuiju 117,5k, Wonsan 111k, Changwon 96,1k, Kaesong 88,7k, Haeju 85k)."
+    }
+  ],
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

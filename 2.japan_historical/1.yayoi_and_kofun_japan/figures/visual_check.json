@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "verified_at_gmt0": "2026-11-20T06:42:00Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_yayoi_and_kofun_japan_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Albers Equal-Area vector map of 13 Yayoi-Kofun Japanese zones plus Pacific Ryukyu/Okinawa inset: 714 sites plotted smoothly with 8 clear boxed callouts (Asuka Capital 42k, Kibi-Tsukuriyama 14k, Dazaifu 14k, Izumo 9,5k, Sakitama 8,5k, Asahi 4,5k, Harunotsuji 3k, Aoyayokogiiseki 2,8k) and 4-column bottom legend."
+    },
+    {
+      "file": "fig2_yayoi_and_kofun_japan_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panels A and B (250BC to 650AD): Kinai-Yamato Core rises smoothly to 945k ahead of Kanto Plain (630k) and Northern Kyushu (585k); Panel B aggregate expands monotonically from 120k to 4,5M with +/-8% uncertainty envelope and upper-left legend clear of the trajectory curve."
+    },
+    {
+      "file": "fig3_yayoi_and_kofun_japan_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A share stackplot (Northern Kyushu early Yayoi lead giving way to Kinai-Yamato and Kanto growth) and Panel B paired Peak vs Terminal bars (Kinai-Yamato 945k, Kanto 630k, Northern Kyushu 585k, Tokai 495k, Setouchi 472,5k, Shikoku 315k, Hokuriku 270k, Southern Kyushu 157,5k) with clean headroom."
+    },
+    {
+      "file": "fig4_yayoi_and_kofun_japan_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A log-log rank-size scatter (n=714, human ticks 1k-10k) and Panel B top-15 settlements (Asuka Capital 42k, Naniwa 35k, Mozu-Furuichi 22k, Makimuku 15k, Dazaifu 14k, Kibi-Tsukuriyama 14k, Naka-Hie 10k, Izumo 9,5k, Sakitama 8,5k, Yoshinogari 5,4k, Karako-Kagi 5k, Ikegami-Sone 3,5k) with zero text clipping."
+    }
+  ],
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

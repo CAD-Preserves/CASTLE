@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "verified_at_gmt0": "2026-11-20T06:41:00Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_castle_macro_zones.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected all 4 Albers Equal-Area panels (A: Prehistoric/Yayoi-Kofun/Three Kingdoms, B: Nara-Heian-Feudal/Silla-Goryeo, C: Tokugawa/Joseon/Colonial, D: Contemporary 47 prefectures + 17 SK + 11 NK units). Smooth vector polygons with dark borders, Ryukyu/Jeju/Hokkaido cleanly framed, bottom-right white legends clear of coastlines and graticule labels."
+    },
+    {
+      "file": "fig2_castle_long_run_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panels A (Japan 250BC-2026AD) and B (Korea 250BC-2026AD): log y-axis uses plain European human ticks (100k, 1M, 10M, 100M; 1M-50M), Tenpyo 735-737AD dip, Imjin War dip, and 1945-1953 Korean War bridge + SK/NK split render crisply with lower-right legends completely clear of trajectory lines."
+    },
+    {
+      "file": "fig3_castle_kriging_diagnostics.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panels A-D: 384 domestic + 54 cross-frontier catchments in Panel A, crisp Horizon 5 Kofun/Three Kingdoms surface (magma) and 1850AD rural density surface (viridis) with 5 clean white-boxed callouts each (Pyongyang, Hanseong, Gyeongju, Fukuoka, Nara; Edo, Kyoto, Naha) and horizontal log colorbars (0,1..10; 10..1k), plus Panel D Matern nu=3/2 semivariogram fit (tau1=1,42, R2=0,981) with zero overlaps."
+    },
+    {
+      "file": "fig4_castle_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A (6-regime log-log rank-size curves with plain human ticks 1k-10M and lower-left legend) and Panel B (Leading 15 Modern Municipalities bar chart: Seoul 10,61M, Tokyo 9,88M, Busan 3,85M, Yokohama 3,78M, Incheon 3,09M, Osaka 3,01M, Daegu 2,51M, Pyongyang 2,39M, Nagoya 2,35M, Sapporo 1,97M, Fukuoka 1,66M, Kawasaki 1,56M, Kobe 1,54M, Daejeon 1,54M, Gwangju 1,5M). Zero duplicates, generous headroom, zero occlusion."
+    }
+  ],
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

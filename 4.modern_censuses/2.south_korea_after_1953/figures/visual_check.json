@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "verified_at_gmt0": "2026-11-20T06:44:30Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_south_korea_after_1953_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Albers Equal-Area vector map of 17 South Korean provinces and metropolitan cities (including Jeju and Sejong): 1.229 municipal and eup/myeon settlements plotted with 8 clear non-overlapping callouts (Seoul 10,61M, Busan 3,85M, Incheon 3,09M, Daegu 2,51M, Daejeon 1,54M, Gwangju 1,5M, Suwon 1,22M, Ulsan 1,17M)."
+    },
+    {
+      "file": "fig2_south_korea_after_1953_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panels A and B (1953AD to 2026AD): Seoul peaks at 10,61M in 1990AD before suburbanising while Gyeonggi surges past Seoul around 2003AD to reach 14,06M; Panel B climbs from 20,45M to a 51,83M plateau in 2020-2026AD inside +/-8% bounds with upper-left legend clear of the curve."
+    },
+    {
+      "file": "fig3_south_korea_after_1953_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A stackplot capturing the dramatic Sudogwon (Gyeonggi, Seoul, Incheon) expansion past 50% of national population alongside South/North Jeolla contraction, and Panel B paired Peak vs Terminal bars (Gyeonggi 14,06M, Seoul 10,61M, Busan 3,85M, South Gyeongsang 3,33M, Incheon 3,12M, Daegu 2,51M)."
+    },
+    {
+      "file": "fig4_south_korea_after_1953_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A log-log rank-size scatter (n=1.229, clean human log ticks 1k-10M) and Panel B Leading 15 Settlements (Seoul 10,61M, Busan 3,85M, Incheon 3,09M, Daegu 2,51M, Daejeon 1,54M, Gwangju 1,5M, Suwon 1,22M, Ulsan 1,17M, Yongin 1,09M, Changwon 1,08M, Goyang 1,05M, Hwaseong 1,03M, Seongnam 950k, Cheongju 879,2k, Bucheon 853k)."
+    }
+  ],
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

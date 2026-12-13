@@ -661,7 +661,9 @@ def render_root_fig4 (arg0_mods):
     if mid not in by_id:
       continue
     for s in by_id[mid]["settlements"].values():
-      nm = str(s.get("name", "")).strip()
+      nm = _clean_sub_label(s.get("name", ""), 24)
+      if not nm:
+        continue
       pk = max((float(v) for v in (s.get("population") or {}).values()), default=0.0)
       if pk > modern_peaks.get(nm, 0.0):
         modern_peaks[nm] = pk

@@ -1,7 +1,7 @@
 {
   "schema_version": "4.0_adm123_attestation",
   "region": "CASTLE",
-  "updated_at_utc": "2026-12-07T03:57:33Z",
+  "updated_at_utc": "2026-12-12T13:53:26Z",
   "entries": [
     {
       "year_start": -3000,
@@ -79,9 +79,9 @@
       "year_start": 1945,
       "year_end": 2026,
       "adm1": "attested",
-      "adm2": "attested",
+      "adm2": "partially_attested",
       "adm3": "partially_attested",
-      "reason": "Post-1945 Japan (47 Todofuken -> 1,118 Gun/Subprefectures/Cities -> 1,741 Shichoson) & South Korea (17 Provinces/Cities -> 228 Sigungu -> 3,503 Eup/Myeon/Dong) fully attested; North Korea ADM2 attested (179 counties) while DPRK ADM3 remains honestly unattested."
+      "reason": "Post-1945 Japan ADM1 (47 Todofuken, 1945-2025) & ADM2 (521 Gun/Cities, 1995-2025) attested; Japan ADM3 all-municipalities attested 2010/2015/2020 and Cities (-shi) 1995-2025; South Korea ADM1 (1949-2025), ADM2 (1980-2025) & ADM3 (2010-2025) attested; North Korea ADM1 (1966, 1980-1987, 1993, 2008) & ADM2 (2008 only, 159 counties) attested while DPRK pre-1966, post-2008, and ADM3 remain honestly unattested."
     }
   ]
 }
